@@ -198,7 +198,7 @@ img { max-width: 100%; display: block; }
   border-radius: 6px;
   overflow-wrap: anywhere;
 }
-.contact .support { margin: 32px 0 0; padding-top: 24px; border-top: 1px solid var(--line); }
+.contact .support { margin: 48px 0 0; padding-top: 28px; border-top: 1px solid var(--line); }
 .btn-solid { background: var(--blue); color: var(--white); }
 .btn-solid:hover { background: var(--blue-dark); color: var(--white); }
 
