@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software Supply Chain Security Series</title>
+  <meta name="description" content="The Software Supply Chain Security Series is a Joint Development Foundation series that publishes standards for widely used software supply chain security technologies.">
+  <link rel="icon" href="assets/logos/ssscs-series.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Work+Sans:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Software Supply Chain Security Series home">
+        <img src="assets/logos/ssscs-series.png" alt="Software Supply Chain Security Series">
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#contact">Contact</a>
+        <a href="https://jointdevelopment.org/" target="_blank" rel="noopener">JDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-text">
+          <p class="eyebrow">A Joint Development Foundation Series</p>
+          <h1>Open Standards for Software Supply Chain Security</h1>
+          <p class="lead">We publish standards for widely used software supply chain security technologies, giving adopters stable, open specifications they can implement with confidence.</p>
+          <a class="btn" href="#projects">Explore the projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section id="about" class="section">
+      <div class="container narrow center">
+        <h2>Our Mission</h2>
+        <p class="intro">The mission of the Software Supply Chain Security Series is <strong>to publish standards for widely used software supply chain security technologies.</strong></p>
+        <p>The series brings proven, widely deployed security technologies under one roof at the <a href="https://jointdevelopment.org/" target="_blank" rel="noopener">Joint Development Foundation</a>, a Linux Foundation organization. Each project keeps its own community and specification process, while the series provides the legal and governance framework needed to publish them as open standards.</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2 class="center">Projects</h2>
+        <p class="center section-sub">Standards published under the Software Supply Chain Security Series.</p>
+
+        <div class="card-grid">
+
+          <!--
+            To add a project, copy one <article class="card"> block below.
+            Put its logo in assets/logos/. If there is no logo yet, use the
+            <div class="card-logo placeholder"> pattern from the DSSE card.
+          -->
+
+          <article class="card">
+            <div class="card-logo">
+              <img src="assets/logos/tuf-horizontal-color.svg" alt="TUF logo">
+            </div>
+            <h3>The Update Framework (TUF)</h3>
+            <p>A framework for securing software update systems that stays resilient even when keys or repositories are compromised. TUF protects package managers, container registries, and update clients around the world.</p>
+            <a class="learn-more" href="https://theupdateframework.io/" target="_blank" rel="noopener">Learn More</a>
+          </article>
+
+          <article class="card">
+            <div class="card-logo">
+              <img src="assets/logos/in-toto-horizontal-color.svg" alt="in-toto logo">
+            </div>
+            <h3>in-toto</h3>
+            <p>A framework for protecting the integrity of the software supply chain end to end. in-toto verifies that each step, from source to build to release, was carried out by the right parties, in the right order.</p>
+            <a class="learn-more" href="https://in-toto.io/" target="_blank" rel="noopener">Learn More</a>
+          </article>
+
+          <article class="card">
+            <div class="card-logo">
+              <img src="assets/logos/uptane-logo.png" alt="Uptane logo">
+            </div>
+            <h3>Uptane</h3>
+            <p>A security framework for over-the-air software updates in automobiles and other complex embedded systems. Built on TUF, Uptane is designed to withstand attacks by nation-state level adversaries.</p>
+            <a class="learn-more" href="https://uptane.org/" target="_blank" rel="noopener">Learn More</a>
+          </article>
+
+          <article class="card">
+            <div class="card-logo placeholder" aria-hidden="true">
+              <span>DSSE</span>
+            </div>
+            <h3>Dead Simple Signing Envelope (DSSE)</h3>
+            <p>A simple, secure format for signing arbitrary data. DSSE authenticates both the message and its type and avoids canonicalization pitfalls. It is used by in-toto, Sigstore, and other attestation systems.</p>
+            <a class="learn-more" href="https://github.com/secure-systems-lab/dsse" target="_blank" rel="noopener">Learn More</a>
+          </article>
+
+        </div>
+
+        <p class="center more-note">More projects are joining the series soon.</p>
+      </div>
+    </section>
+
+    <!-- Leadership -->
+    <section id="leadership" class="section">
+      <div class="container">
+        <h2 class="center">Leadership</h2>
+        <p class="center section-sub">The series is guided by its Steering Committee.</p>
+
+        <div class="people">
+          <div class="person">
+            <div class="avatar" aria-hidden="true">JC</div>
+            <h3>Justin Cappos</h3>
+            <p class="role">Steering Committee</p>
+            <p class="bio">Professor of Computer Science and Engineering at NYU. His research focuses on software supply chain security, software update systems, and making security practical for real-world deployments.</p>
+            <p class="links">
+              <a href="https://ssl.engineering.nyu.edu/personalpages/jcappos/" target="_blank" rel="noopener">Homepage</a>
+              <a href="https://github.com/JustinCappos" target="_blank" rel="noopener">GitHub</a>
+            </p>
+          </div>
+          <div class="person">
+            <div class="avatar" aria-hidden="true">ST</div>
+            <h3>Santiago Torres-Arias</h3>
+            <p class="role">Steering Committee</p>
+            <p class="bio">Assistant Professor of Electrical and Computer Engineering at Purdue University. His research focuses on software supply chain security, applied cryptography, and systems security.</p>
+            <p class="links">
+              <a href="https://badhomb.re" target="_blank" rel="noopener">Homepage</a>
+              <a href="https://github.com/SantiagoTorres" target="_blank" rel="noopener">GitHub</a>
+            </p>
+          </div>
+          <div class="person">
+            <div class="avatar" aria-hidden="true">AG</div>
+            <h3>Adolfo García Veytia <span class="aka">(Puerco)</span></h3>
+            <p class="role">Steering Committee</p>
+            <p class="bio">Software engineer and founder of Carabiner Systems. He is the 2026 Security Community Individual Representative (SCIR) on the OpenSSF Governing Board and a Technical Lead for Kubernetes SIG Release, and has built open source SBOM and VEX tooling, including OpenVEX and protobom.</p>
+            <p class="links">
+              <a href="https://github.com/puerco" target="_blank" rel="noopener">GitHub</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container narrow center">
+        <h2>Get in Touch</h2>
+        <p>Questions, ideas, or interested in bringing a project into the series? Reach out to us in the <strong class="channel">#software-supply-chain-security-series</strong> channel on the OpenSSF Slack.</p>
+        <a class="btn btn-solid" href="https://slack.openssf.org/" target="_blank" rel="noopener">Join the OpenSSF Slack</a>
+      </div>
+    </section>
+
+    <!-- JDF band -->
+    <section class="section band">
+      <div class="container band-inner">
+        <div>
+          <h2>Part of the Joint Development Foundation</h2>
+          <p>The Joint Development Foundation, part of the Linux Foundation, provides the corporate and legal infrastructure that lets communities develop and publish open standards efficiently.</p>
+        </div>
+        <a href="https://jointdevelopment.org/" target="_blank" rel="noopener" class="band-logo">
+          <img src="assets/logos/jdf-horizontal-color.svg" alt="Joint Development Foundation">
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Copyright &copy; 2026 Joint Development Foundation Projects, LLC, Software Supply Chain Security Series and its contributors. All rights reserved.</p>
+      <p>For trademark usage, please see the <a href="https://www.linuxfoundation.org/legal/trademark-usage" target="_blank" rel="noopener">Linux Foundation Trademark Usage</a> page.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
